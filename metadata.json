@@ -1,0 +1,6 @@
+{
+  "name": "WaveSight",
+  "description": "Real-time Wi-Fi signal attenuation, motion variance, and directional RF field scanner for sensing nearby obstructions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
